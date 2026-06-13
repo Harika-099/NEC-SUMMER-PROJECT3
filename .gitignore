@@ -1,0 +1,35 @@
+# Secrets & Config
+config/secrets.py
+.env
+.env.local
+
+# Database
+database.db
+*.db
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads & Reports
+uploads/*
+reports/*
+
+# Virtual Environments
+venv/
+env/
+ENV/
